@@ -1728,3 +1728,24 @@ section {
         translate: 0 -6px
     }
 }
+.q-in>*{min-width:0}
+.q-form{width:100%;max-width:100%}
+.q-form label{min-width:0}
+.q-form input,.q-form select,.q-form textarea{width:100%;max-width:100%;min-width:0;display:block;box-sizing:border-box}
+.q-form textarea{resize:vertical}
+
+@media(max-width:980px){
+  .q-in{grid-template-columns:minmax(0,1fr);gap:28px;text-align:center}
+  .q-form{max-width:520px;margin-inline:auto;text-align:right}
+  .q-text .ticks{display:inline-block;text-align:right}
+}
+
+@media(max-width:560px){
+  .quote{padding:56px 0;overflow-x:hidden}
+  .q-in{width:92%}
+  .q-form{padding:18px 14px;gap:12px;border-radius:20px}
+  .q-form label{font-size:13.5px}
+  .q-form input,.q-form select,.q-form textarea{padding:10px 12px;font-size:14px;border-radius:12px}
+  .q-form .btn{padding:12px 14px;font-size:15px;white-space:normal}
+  .q-text h2{font-size:23px}
+}
